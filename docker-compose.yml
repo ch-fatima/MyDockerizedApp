@@ -5,7 +5,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: myapp-api
+    container_name: mydockerizedapp
     ports:
       - "5000:5000"
     environment:
