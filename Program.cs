@@ -25,7 +25,7 @@ app.UseCors();
 app.UseHttpsRedirection();
 app.UseAuthorization();
 
-var products = new List<string> { "لپ تاپ", "موبایل", "کتاب", "لوازم جانبی موبایل" };
+var products = new List<string> { "لپ تاپ", "موبایل", "کتاب", "دیجیتال" };
 
 app.MapGet("/products", () => products);
 app.MapPost("/products", (string newProduct) =>
